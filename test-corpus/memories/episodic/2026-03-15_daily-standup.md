@@ -1,4 +1,4 @@
-# Daily Standup — March 15, 2026
+# Daily Standup -- March 15, 2026
 
 **Date:** 2026-03-15
 **Facilitator:** Diana Ross
@@ -7,7 +7,7 @@
 
 - Diana Ross is working on the NATS migration prototype
 - Blocked on ClickHouse schema approval (waiting since 2026-03-08)
-- PR #847 merged — Redis OOM fix from the March 10 incident
+- PR #847 merged -- Redis OOM fix from the March 10 incident
 
 ## Action Items
 

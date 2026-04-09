@@ -1,4 +1,4 @@
-# Daily Standup — January 14, 2026
+# Daily Standup -- January 14, 2026
 
 **Date:** 2026-01-14
 **Facilitator:** Priya Patel
@@ -7,7 +7,7 @@
 
 - Priya Patel is working on the NATS migration prototype
 - Blocked on ClickHouse schema approval (waiting since 2026-01-07)
-- PR #847 merged — Redis OOM fix from the March 10 incident
+- PR #847 merged -- Redis OOM fix from the March 10 incident
 
 ## Action Items
 
